@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohamed Ashraf bento portfolio</title>
+<meta name="claude:search" content="One-page portfolio website for Mohamed Ashraf, an independent Android developer in Egypt. Presents his personal assistant tools by stage: Personal Cash Flow in development, Second Mind and Iron Gym Tracker in design. Also covers a four-step process, privacy and contact details. Bento grid look with crisp cobalt, yellow and white tiles. Also called a developer website or personal site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e4e2dd;--ink:#17181c;--cob:#2446e8;--yel:#ffd84a;--pink:#ffb9c6}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Onest,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,50px)}h2{font-size:32px}h3{font-size:23px}
+p{margin:0;max-width:58ch}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+main{max-width:1180px;margin:auto;padding:0 14px 14px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.t{background:#fff;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:12px;grid-column:span 2}
+.w3,.half{grid-column:span 3}.w4{grid-column:span 4}.w6{grid-column:span 6}
+.cob{background:var(--cob);color:#fff}.yel{background:var(--yel)}.ink{background:var(--ink);color:#fff}.pink{background:var(--pink)}
+.end{margin-top:auto}small{font-size:14px;font-weight:600}
+@media(max-width:760px){main{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 10px 10px}.t{grid-column:span 2;padding:22px}.t.half{grid-column:span 1;padding:18px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{max-width:1180px;margin:auto;padding:12px 18px;display:flex;flex-wrap:wrap;align-items:center;gap:0 22px}nav b{font-size:18px;margin-right:auto;padding:8px 0}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:600}nav a:hover{text-decoration:underline}
+@media(max-width:560px){nav b{flex:1 0 100%;padding-bottom:0}}
+.btn{align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:12px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none}
+.big{font-size:clamp(34px,4vw,44px);font-weight:700;line-height:1.1;letter-spacing:-.02em}
+.r{display:grid;grid-template-columns:6em minmax(0,1fr) 4em;gap:10px;align-items:center;font-size:15px;font-variant-numeric:tabular-nums}.r i{height:16px;border-radius:5px;background:var(--cob)}.r span:last-child{text-align:right}
+</style>
+<nav><b>Mohamed Ashraf</b><a href="#apps">Apps</a><a href="#process">Process</a><a href="#privacy">Privacy</a><a href="#contact">Contact</a></nav>
+<main>
+<header class="t w4 cob" style="padding-block:36px;gap:20px"><h1>I build apps that make everyday life easier to manage</h1><p>I’m Mohamed Ashraf, an independent Android developer in Egypt. I make personal assistant tools that help people manage and track their lives, and use their own data to make clear, easy decisions.</p><a class="btn end" href="#apps">See my apps</a></header>
+<div class="t yel"><p>Balance this month</p><div class="big">EGP 12,300</div>
+<svg class="end" viewBox="0 0 280 150" role="img" aria-label="Balance falling from 22,000 to 12,300 over the month"><path d="M0 20H60V72H130V91H200V98H280V150H0Z" fill="#17181c"/><path d="M0 20H60V72H130V91H200V98H280" fill="none" stroke="#2446e8" stroke-width="7"/></svg><small>Sample figures</small></div>
+<div class="t w3"><h3>Where the money goes</h3><div class="r"><span>Rent</span><i></i><span>6,500</span></div><div class="r"><span>Groceries</span><i style="width:36%"></i><span>2,340</span></div><div class="r"><span>Transport</span><i style="width:13.2%"></i><span>860</span></div><small class="end">Illustration with sample figures</small></div>
+<div class="t w3 ink" id="apps"><h2>Personal Assistant Tools</h2><p>Each tool turns everyday data into simple analysis, so the next decision is clear and easy. Personal Cash Flow is the first example.</p></div>
+<article class="t yel"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><rect y="30" width="14" height="26" rx="4" fill="#17181c"/><rect x="21" y="14" width="14" height="42" rx="4" fill="#17181c"/><rect x="42" width="14" height="56" rx="4" fill="#2446e8"/></svg><h3>Personal Cash Flow</h3><p>Helps people track the money coming in and going out, and plan their financial life with a clear view of what is ahead.</p><small class="end">In development</small></article>
+<article class="t pink"><svg width="56" height="56" viewBox="0 0 56 56" aria-hidden="true"><circle cx="20" cy="28" r="20" fill="#17181c"/><circle cx="37" cy="28" r="16" fill="none" stroke="#2446e8" stroke-width="6"/></svg><h3>Second Mind</h3><small class="end">In design, not published yet</small></article>
+<article class="t"><svg width="70" height="56" viewBox="0 0 70 56" aria-hidden="true"><path d="M10 28h50" stroke="#17181c" stroke-width="7"/><rect x="10" y="6" width="12" height="44" rx="4" fill="#2446e8"/><rect x="48" y="6" width="12" height="44" rx="4" fill="#2446e8"/><rect y="15" width="8" height="26" rx="3" fill="#17181c"/><rect x="62" y="15" width="8" height="26" rx="3" fill="#17181c"/></svg><h3>Iron Gym Tracker</h3><p>A tracker for gym training.</p><small class="end">In design, not published yet</small></article>
+<div class="t w6 cob" id="process"><h2>How I build an app</h2><p>Four steps, from the first sketch to the store.</p></div>
+<div class="t half"><h3>1. Plan</h3><p>I define who the app is for and sketch each screen.</p></div>
+<div class="t half"><h3>2. Build</h3><p>I ask only for the permissions the app needs to work.</p></div>
+<div class="t half"><h3>3. Test</h3><p>Real people try it on real phones, and I fix what they find.</p></div>
+<div class="t half yel"><h3>4. Release</h3><p>I publish, answer user emails and keep the app updated.</p></div>
+<section class="t w3 pink" id="privacy"><h2>Privacy comes with every app</h2><p>Each app I publish has its own privacy policy. It explains what data the app uses, why it needs it and how to ask for it to be deleted.</p></section>
+<section class="t w3 ink" id="contact"><h2>Contact</h2><a style="font-size:clamp(21px,2.7vw,30px);font-weight:600;overflow-wrap:anywhere" href="mailto:Ma9978799@gmail.com">Ma9978799@gmail.com</a><p>Write to me about support, feedback, privacy requests or working together.</p><small class="end">© 2026 Mohamed Ashraf, Egypt</small></section>
+</main>
+</body>
+</html>
